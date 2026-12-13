@@ -381,10 +381,20 @@
 
 .certifications-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 72px) / 4);
   gap: 24px;
 
   margin-top: 48px;
+  padding: 8px 0 16px;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+}
+
+.certifications-grid:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 4px;
 }
 
 .certifications-controls {
@@ -394,8 +404,7 @@
   margin-top: 24px;
 }
 
-.certifications-controls[hidden],
-.certification-card[hidden] {
+.certifications-controls[hidden] {
   display: none;
 }
 
@@ -575,7 +584,7 @@
   ---------------------------------------- */
 
   .certifications-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-auto-columns: calc((100% - 24px) / 2);
   }
 }
 
@@ -716,7 +725,7 @@
   ---------------------------------------- */
 
   .certifications-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-auto-columns: calc((100% - 16px) / 2);
 
     gap: 16px;
 
@@ -763,7 +772,7 @@
   ---------------------------------------- */
 
   .certifications-grid {
-    grid-template-columns: 1fr;
+    grid-auto-columns: 85%;
   }
 
   .certification-card__badge {
