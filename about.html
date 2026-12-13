@@ -26,6 +26,7 @@
 
     <!-- JavaScript -->
     <script src="../js/main.js" defer></script>
+    <script src="../js/certifications.js" defer></script>
   </head>
 
   <body>
@@ -289,7 +290,24 @@
 
           <h2 class="section__title">Certifications</h2>
 
-          <div class="certifications-grid">
+          <div class="certifications-controls" hidden>
+            <button
+              type="button"
+              class="certifications-controls__button"
+              data-certifications-previous
+              aria-label="前の資格を表示"
+              aria-controls="certifications-grid"
+            >←</button>
+            <button
+              type="button"
+              class="certifications-controls__button"
+              data-certifications-next
+              aria-label="次の資格を表示"
+              aria-controls="certifications-grid"
+            >→</button>
+          </div>
+
+          <div class="certifications-grid" id="certifications-grid">
             <!-- Claude Certified Associate – Foundations -->
             <article class="certification-card">
               <div class="certification-card__badge">
