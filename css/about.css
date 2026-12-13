@@ -389,7 +389,12 @@
   padding: 8px 0 16px;
   overflow-x: auto;
   overscroll-behavior-x: contain;
-  scrollbar-width: thin;
+  /* Infinite loop: a scrollbar would misrepresent the position. */
+  scrollbar-width: none;
+}
+
+.certifications-grid::-webkit-scrollbar {
+  display: none;
 }
 
 .certifications-grid:focus-visible {
