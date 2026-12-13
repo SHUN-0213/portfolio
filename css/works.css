@@ -74,6 +74,9 @@
 ---------------------------------------- */
 
 .work-detail__preview {
+  position: relative;
+
+  aspect-ratio: 16 / 10;
   margin-bottom: 48px;
 
   overflow: hidden;
@@ -84,18 +87,27 @@
 
 .work-detail__preview a {
   display: block;
+  height: 100%;
 }
 
-.work-detail__preview img {
+/* 縦長スクリーンショットは上部だけを見せて高さを揃える */
+.work-detail__preview-img {
   display: block;
 
   width: 100%;
-  height: auto;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center top;
 
   transition: transform 0.4s ease;
 }
 
-.work-detail__preview a:hover img {
+.work-detail__preview-img--left {
+  object-position: left top;
+}
+
+.work-detail__preview a:hover .work-detail__preview-img {
   transform: scale(1.03);
 }
 
@@ -180,23 +192,16 @@
    Work Contact (CTA)
 ======================================== */
 
+/* Contactはトップページと同じ青ベタに統一（.contactのスタイルを使用） */
 .work-contact {
-  padding: var(--spacing-section) 0;
-
   text-align: center;
-
-  background-color: var(--color-background-sub);
 }
 
 .work-contact__description {
   max-width: 480px;
 
-  margin: 24px auto 40px;
-
-  color: var(--color-text-sub);
-
-  font-size: 16px;
-  line-height: 1.8;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* ========================================

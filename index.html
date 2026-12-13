@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>SHUN | Web Developer</title>
+    <title>SHUN TANAKA | Web Developer</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -42,6 +42,15 @@
 
           <a href="./works.html" class="hero__button"> VIEW WORKS </a>
         </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <div class="hero__visual-main">
+            <img src="./img/plus1.png" alt="" width="1280" height="720" />
+          </div>
+          <div class="hero__visual-sub">
+            <img src="../img/cake-shop.png" alt="" />
+          </div>
+        </div>
       </section>
 
       <!-- Works -->
@@ -64,7 +73,7 @@
                 rel="noopener noreferrer"
               >
                 <div class="works__image">
-                  <img src="../img/cake-shop.png" alt="Cake Shop Website" />
+                  <img class="works__image-img" src="../img/cake-shop.png" alt="Cake Shop Website" />
                 </div>
 
                 <h3 class="works__title">Cake Shop Website</h3>
@@ -83,11 +92,12 @@
               >
                 <div class="works__image">
                   <iframe
+                    class="preview-frame"
                     src="https://lueur-salon-nine.vercel.app/"
                     title="Lueur Salon Website Preview"
                     loading="lazy"
                     tabindex="-1"
-                    style="display: block; width: 100%; height: 100%; border: none; pointer-events: none;"
+                    scrolling="no"
                   ></iframe>
                 </div>
 
@@ -101,7 +111,7 @@
             <article class="works__item">
               <a href="https://plus1-omega.vercel.app/" target="_blank" rel="noopener noreferrer">
                 <div class="works__image">
-                  <img src="./img/plus1.png" alt="Plus1（+1Coffee）のトップページ" width="1280" height="720" loading="lazy" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top;" />
+                  <img class="works__image-img works__image-img--left" src="./img/plus1.png" alt="Plus1（+1Coffee）のトップページ" width="1280" height="720" loading="lazy" />
                 </div>
                 <h3 class="works__title">Plus1 / +1Coffee</h3>
                 <p class="works__category">HTML / CSS / JavaScript / Vercel</p>
@@ -162,7 +172,7 @@
         <div class="section__inner">
           <p class="section__eyebrow">03 / ABOUT</p>
 
-          <h2 class="section__title">SHUN</h2>
+          <h2 class="section__title">SHUN TANAKA</h2>
 
           <p class="about__role">Web Developer</p>
 
@@ -177,8 +187,8 @@
             <span>JavaScript</span>
             <span>React</span>
             <span>TypeScript</span>
-            <span>java</span>
-            <span>python</span>
+            <span>Java</span>
+            <span>Python</span>
           </div>
 
           <a href="./about.html" class="section__link"> ABOUT ME → </a>
@@ -198,6 +208,16 @@
 
               <h3 class="certifications__title">
                 Claude Certified Associate – Foundations（CCAO-F）
+              </h3>
+
+              <p class="certifications__year">2026</p>
+            </article>
+
+            <article class="certifications__item">
+              <p class="certifications__category">AWS</p>
+
+              <h3 class="certifications__title">
+                AWS Certified AI Practitioner
               </h3>
 
               <p class="certifications__year">2026</p>
