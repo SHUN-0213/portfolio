@@ -25,11 +25,14 @@ if (certificationGrid) {
       certificationGrid.prepend(cards[firstVisibleIndex]);
       showCertifications();
     });
-    nextButton.addEventListener("click", () => {
+    function showNextCertification() {
       certificationGrid.append(cards[firstVisibleIndex]);
       firstVisibleIndex = (firstVisibleIndex + 1) % cards.length;
       showCertifications();
-    });
+    }
+
+    nextButton.addEventListener("click", showNextCertification);
+    window.setInterval(showNextCertification, 6000);
     showCertifications();
   }
 }
