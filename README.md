@@ -1,4 +1,4 @@
-# SHUN TANAKA - Portfolio
+# SHUN - Portfolio
 
 Web Developer / Web Creator のポートフォリオサイトです。
 
