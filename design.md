@@ -19,13 +19,13 @@ PC / Tablet / Mobile レスポンシブ対応
 全ページ共通のHeader / Footer
 2. Header
 ┌─────────────────────────────────────────┐
-│ SHUN TANAKA                         ☰  │
+│ SHUN                         ☰  │
 └─────────────────────────────────────────┘
 PC
 
 左：
 
-SHUN TANAKA
+SHUN
 
 右：
 
@@ -176,7 +176,7 @@ ABOUT
 ────────────
 
 
-SHUN TANAKA
+SHUN
 
 Web Developer / Web Creator
 
@@ -253,14 +253,14 @@ Webシステム開発について、
 9. Footer
 ┌─────────────────────────────────────────┐
 │                                         │
-│ SHUN TANAKA                             │
+│ SHUN                             │
 │ Web Developer / Web Creator             │
 │                                         │
 │ LinkedIn   Instagram   GitHub           │
 │                                         │
 │ ─────────────────────────────────────   │
 │                                         │
-│ © 2026 SHUN TANAKA                      │
+│ © 2026 SHUN                      │
 │                                         │
 └─────────────────────────────────────────┘
 10. Page Flow
